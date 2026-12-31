@@ -4,7 +4,7 @@ License scope
 =============
 
 This repository contains three kinds of material under three different
-licenses. LICENSE holds the MIT License text; it applies only to the code
+licenses. LICENSE holds the MITNC-1.1 License text; it applies only to the code
 (part 3 below). This section states what each license covers.
 
 1. Material derived from WordNet 3.0 (Princeton University)
@@ -27,7 +27,7 @@ licenses. LICENSE holds the MIT License text; it applies only to the code
    The WordNet-derived data of part 1 is not "data the GEUL project produced"
    in this sense and is not CC0.
 
-3. Code — MIT License (LICENSE)
+3. Code — MITNC-1.1 License (LICENSE)
    The scripts written for this project (artifacts/scripts/ and other code).
 
    Where a file mixes both kinds (for example artifacts/verb_bits.json, whose
